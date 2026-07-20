@@ -44,7 +44,7 @@ Aplicación de control de fabrica de chocolate desarrollada en **java** y **My S
 
 ---
 
-### 💼 [Proyectos Pontia](https://github.com/JesusSanchezMiguel/Proyectos_PontIA)
+### 💼 [Proyectos PontIA](https://github.com/JesusSanchezMiguel/Proyectos_PontIA)
 Diferentes proyectos realizados en el master de Formacion superior Intensiva en Inteligencia artificial en Pontia.
 
 **Tecnologías:** Python, BBDD My SQL, LLms, RAG, prompt Engeniering etc.
