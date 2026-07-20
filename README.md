@@ -30,14 +30,14 @@
 
 ## 📂 Mis proyectos
 
-### ❤️ [Mis Personas Favoritas](https://github.com/JesusSanchezMiguel/My_Application)
+### ❤️ [Mis Personas Favoritas](https://github.com/JesusSanchezMiguel/mispersonasfavoritas)
 Aplicación Android desarrollada con **Kotlin** y **Jetpack Compose** para registrar y gestionar tus personas favoritas. Proyecto realizado como ejercicio del ciclo formativo DAM.
 
 **Tecnologías:** Kotlin · Jetpack Compose · Android Studio
 
 ---
 
-### 🍫 [Recogida de Datos - Fábrica de Chocolate](https://github.com/JesusSanchezMiguel/)
+### 🍫 [Recogida de Datos - Fábrica de Chocolate](https://github.com/JesusSanchezMiguel/Recogida-de-datos---Fabrica-de-chocolate)
 Aplicación de control de fabrica de chocolate desarrollada en **java** y **My SQL ** para registar fallos y manejar el inicio y fin de produccion. Ademas de simular funcionamiento mediante HMI.
 
 **Tecnologías:** Java · My SQL · Jasper Reports . PLC Siemens
