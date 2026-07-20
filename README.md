@@ -37,7 +37,7 @@ Aplicación Android desarrollada con **Kotlin** y **Jetpack Compose** para regis
 
 ---
 
-### 🍫 Recogida de Datos - Fábrica de Chocolate [Mis Personas Favoritas](https://github.com/JesusSanchezMiguel/My_Application)
+### 🍫 [Recogida de Datos - Fábrica de Chocolate](https://github.com/JesusSanchezMiguel/)
 Aplicación de control de fabrica de chocolate desarrollada en **java** y **My SQL ** para registar fallos y manejar el inicio y fin de produccion. Ademas de simular funcionamiento mediante HMI.
 
 **Tecnologías:** Java · My SQL · Jasper Reports . PLC Siemens
